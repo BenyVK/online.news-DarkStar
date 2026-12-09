@@ -29,7 +29,7 @@ What you can change from here:
 ```json
 {
   "launcher": {
-    "versionCode": 2,
+    "versionCode": 3,
     "versionName": "1.2",
     "apkUrl": "https://github.com/BenyVK/online.news-DarkStar/releases/latest/download/DarkStar.apk",
     "changelog": "Live news and servers from GitHub, real ping and player count, in-app game file downloads.",
