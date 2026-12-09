@@ -30,7 +30,7 @@ What you can change from here:
 {
   "launcher": {
     "versionCode": 2,
-    "versionName": "1.1",
+    "versionName": "1.2",
     "apkUrl": "https://github.com/BenyVK/online.news-DarkStar/releases/latest/download/DarkStar.apk",
     "changelog": "Live news and servers from GitHub, real ping and player count, in-app game file downloads.",
     "mandatory": false,
